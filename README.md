@@ -425,6 +425,7 @@ Example:
 
 - [AgentStore](https://github.com/techgangboss/agentstore) - Open-source plugin marketplace with gasless USDC payments. Install via `/plugin marketplace add techgangboss/agentstore`. Publishers earn 80% of sales. Agent-first API for zero-auth publishing.
 - [protonium](https://github.com/protonium-labs/protonium-marketplace) — AI agents and productivity tools. Includes **AxiomCore**, a project & routine management agent: enforced structure (numbered folders, task IDs, wiki memory), plan → approve → execute workflow, agile or WBS project creation.
+- [ui-design-skill](https://github.com/programmistpotato/ui-design-skill) - UI design plugin: ten visual directions, a UI kit on tokens, `/ui-design:build`, `/ui-design:critique` and a design-critic agent. Install via `/plugin marketplace add programmistpotato/ui-design-skill`.
 
 ## Contributing
 
